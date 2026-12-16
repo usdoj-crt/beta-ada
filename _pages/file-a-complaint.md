@@ -44,7 +44,7 @@ The nature of your complaint determines where you should file it. The informatio
 
 [File with Equal Employment Opportunity Commission (EEOC)](http://www.eeoc.gov/filing-charge-discrimination){: .pa11y-skip .file-a-complaint .text-bold .desktop:padding-left-7}{: data-ga-event-name="EEOC file a complaint link"}
 
-{% include fac-option.html title="Issues with Air Travel" info="(involving a specific airline)" icon="flight" %}
+{% include fac-option.html title="Issues with Transportation and Travel" icon="flight" %}
 
 [File with Department of Transportation](http://www.transportation.gov/airconsumer/complaints-alleging-discriminatory-treatment-against-disabled-travelers){: .pa11y-skip .file-a-complaint .text-bold .desktop:padding-left-7}{: data-ga-event-name="DOT file a complaint link"}
 
